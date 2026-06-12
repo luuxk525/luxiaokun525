@@ -1,0 +1,93 @@
+[
+  {
+    "id": "sound-visualization",
+    "title": "친구와 함께한 소주 봄",
+    "thumbnail": "images/luuxk.jpg",
+    "role": "소주에서 먹은 꽃향기 아이스크림",
+    "featured": true,
+    "detailImages": [
+      "images/suzhou1.jpg",
+      "images/suzhou2.jpg",
+      "images/suzhou3.jpg"
+    ],
+    "description": "소주의 봄은 친구와 함께라 더 따뜻했어요. 한복, 음식, 정원의 풍경까지 모든 순간이 오래 기억될 것 같아요."
+  },
+  {
+    "id": "interactive-web-art",
+    "title": "일본 여행 시작",
+    "thumbnail": "images/luuxk2.jpg",
+    "role": "추억으로 남은 눈과 밤거리！",
+    "featured": false,
+    "detailImages": [
+      "images/riben1.jpg",
+      "images/riben2.jpg",
+      "images/riben3.jpg"
+    ],
+    "description": "하코네의 눈이 지붕에 내리고, 도쿄의 네온이 밤을 밝히던 따뜻한 겨울이었어요.."
+  },
+  {
+    "id": "project-3",
+    "title": "유니버설 스튜디오 방문",
+    "thumbnail": "images/luuxk8.jpg",
+    "role": "마법과 모험이 가득한 하루",
+    "featured": false,
+    "detailImages": [
+      "images/huanqiu1.jpg",
+      "images/huanqiu2.jpg",
+      "images/huanqiu3.jpg"
+    ],
+    "description": "호그와트에 들어가고, 공룡을 쫓고, 미니언에게 웃음을 터뜨린 하루, 행복이 가득했어요."
+  },
+  {
+    "id": "project-4",
+    "title": "박물관에서의 오후",
+    "thumbnail": "images/luuxk9.jpg",
+    "role": "오래된 이야기와 빛의 시간",
+    "featured": false,
+    "detailImages": [
+      "images/bowg1.jpg",
+      "images/bowg2.jpg",
+      "images/b0wg3.jpg"
+    ],
+    "description": "조용한 전시장에 들어가 오래된 유물과 글씨를 보니 시간이 느리게 흐르는 것 같았어요."
+  },
+  {
+    "id": "project-5",
+    "title": "곁에 있는 소중한 사람들과",
+    "thumbnail": "images/luuxk10.jpg",
+    "role": "친구와 함께한 행복 모음",
+    "featured": false,
+    "detailImages": [
+      "images/py2.jpg",
+      "images/py1.jpg",
+      "images/py3.jpg"
+    ],
+    "description": "친구랑 붙어다니고 맛있는 거 먹고 벚꽃 보고 불꽃놀이 기다리니 행복 만렙이 됐어요!봄의 행복은 풍경도 절반, 곁에 있는 사람도 절반이에요."
+  },
+  {
+    "id": "project-6",
+    "title": "나의 사계절",
+    "thumbnail": "images/luuxk11.jpg",
+    "role": "혼자서도 충분히 행복한 날들",
+    "featured": false,
+    "detailImages": [
+      "images/sh2.jpg",
+      "images/sh3.jpg",
+      "images/sh1.jpg"
+    ],
+    "description": "달콤한 디저트와 꽃, 회전목마까지—계절마다 나에게 주는 작은 선물 같아요."
+  },
+  {
+    "id": "project-7",
+    "title": "맛있는 일상",
+    "thumbnail": "images/luuxk12.jpg",
+    "role": "매일매일 즐기는 맛의 기쁨",
+    "featured": false,
+    "detailImages": [
+      "images/cd1.jpg",
+      "images/cd2.jpg",
+      "images/cd3.jpg"
+    ],
+    "description": "고기 구워 먹고, 라면에 떡볶이, 달콤한 케이크까지 다 챙겨 먹었어^^"
+  }
+]
